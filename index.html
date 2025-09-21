@@ -1,0 +1,207 @@
+<!-- Nedanik - Static HTML landing page (single file)
+Save this as `index.html` and open in a browser. Uses Tailwind via CDN for quick styling. -->
+
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nedanik — Simple Modern</title>
+  <meta name="description" content="Nedanik — simple, modern, useful landing page" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* small custom styles */
+    .backdrop-blur { backdrop-filter: blur(6px); }
+  </style>
+</head>
+<body class="min-h-screen bg-gray-50 text-gray-900 antialiased">
+  <header class="bg-white/60 backdrop-blur sticky top-0 z-30 border-b">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-lg bg-gradient-to-tr from-indigo-600 to-pink-500 flex items-center justify-center text-white font-bold">N</div>
+        <div>
+          <h1 class="text-lg font-semibold">Nedanik</h1>
+          <p class="text-xs text-gray-500 -mt-0.5">simple • modern • useful</p>
+        </div>
+      </div>
+
+      <nav id="mainNav" class="hidden md:flex gap-6 items-center text-sm">
+        <a class="hover:text-indigo-600" href="#features">Fitur</a>
+        <a class="hover:text-indigo-600" href="#about">Tentang</a>
+        <a class="hover:text-indigo-600" href="#pricing">Paket</a>
+        <a class="hover:text-indigo-600" href="#contact">Kontak</a>
+        <button class="ml-4 bg-indigo-600 text-white px-4 py-2 rounded-md text-sm shadow">Masuk</button>
+      </nav>
+
+      <button id="menuBtn" class="md:hidden p-2 rounded-md border">Menu</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="max-w-6xl mx-auto px-6 py-16 flex flex-col md:flex-row items-center gap-10">
+      <div class="flex-1">
+        <h2 class="text-4xl md:text-5xl font-extrabold leading-tight">Selamat datang di <span class="text-indigo-600">Nedanik</span></h2>
+        <p class="mt-4 text-gray-600 max-w-xl">Nedanik adalah solusi online sederhana dan modern untuk menampilkan produk, layanan, atau portofolio Anda. Cepat, responsif, dan mudah disesuaikan.</p>
+
+        <div class="mt-6 flex gap-3">
+          <a href="#pricing" class="inline-block bg-indigo-600 text-white px-5 py-3 rounded-md shadow">Mulai Sekarang</a>
+          <a href="#about" class="inline-block border px-5 py-3 rounded-md text-sm">Pelajari Lebih Lanjut</a>
+        </div>
+
+        <div class="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-3">
+          <div class="p-3 bg-white rounded-lg shadow-sm">
+            <div class="text-xs text-gray-500">Kecepatan</div>
+            <div class="font-semibold">Optimized</div>
+          </div>
+          <div class="p-3 bg-white rounded-lg shadow-sm">
+            <div class="text-xs text-gray-500">Desain</div>
+            <div class="font-semibold">Modern</div>
+          </div>
+          <div class="p-3 bg-white rounded-lg shadow-sm">
+            <div class="text-xs text-gray-500">Support</div>
+            <div class="font-semibold">24/7</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex-1 max-w-md w-full">
+        <div class="rounded-2xl overflow-hidden shadow-xl border">
+          <img alt="mock" src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1200&q=80&auto=format&fit=crop" class="w-full h-64 object-cover" />
+          <div class="p-4 bg-white">
+            <h3 class="font-semibold">Tampilan contoh</h3>
+            <p class="text-sm text-gray-500 mt-1">Contoh gambar untuk hero. Ganti dengan foto produk Anda.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="border-t">
+      <div class="max-w-6xl mx-auto px-6 py-12">
+        <h3 class="text-2xl font-bold">Fitur Utama</h3>
+        <p class="text-gray-600 mt-2">Fitur yang dirancang untuk membuat website Anda menonjol.</p>
+
+        <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="p-6 bg-white rounded-lg shadow-sm">
+            <h4 class="font-semibold">Responsive</h4>
+            <p class="mt-2 text-sm text-gray-500">Tampilan yang pas di semua ukuran layar — ponsel, tablet, dan desktop.</p>
+          </div>
+          <div class="p-6 bg-white rounded-lg shadow-sm">
+            <h4 class="font-semibold">Kemudahan Kustomisasi</h4>
+            <p class="mt-2 text-sm text-gray-500">Mudah mengubah teks, gambar, dan warna agar cocok dengan brand Anda.</p>
+          </div>
+          <div class="p-6 bg-white rounded-lg shadow-sm">
+            <h4 class="font-semibold">Performa</h4>
+            <p class="mt-2 text-sm text-gray-500">Dibangun dengan praktik terbaik untuk performa dan aksesibilitas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="bg-white">
+      <div class="max-w-6xl mx-auto px-6 py-12 flex flex-col md:flex-row items-center gap-10">
+        <div class="flex-1">
+          <h3 class="text-2xl font-bold">Tentang Nedanik</h3>
+          <p class="mt-3 text-gray-600">Nedanik dirancang untuk pelaku usaha kecil, kreator, dan pemilik bisnis yang ingin kehadiran digital yang rapi tanpa ribet. Anda mendapatkan template yang mudah dikustom dan siap dipublikasikan.</p>
+
+          <ul class="mt-4 space-y-2 text-sm text-gray-600">
+            <li>• Template ready-to-use</li>
+            <li>• Dokumentasi singkat</li>
+            <li>• Siap untuk integrasi pembayaran dan analytics</li>
+          </ul>
+        </div>
+
+        <div class="flex-1">
+          <div class="rounded-lg border overflow-hidden">
+            <img alt="team" src="https://images.unsplash.com/photo-1557800636-894a64c1696f?w=1200&q=80&auto=format&fit=crop" class="w-full h-64 object-cover" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="max-w-6xl mx-auto px-6 py-12">
+      <h3 class="text-2xl font-bold">Paket</h3>
+      <p class="text-gray-600 mt-2">Pilih paket sesuai kebutuhan — mulai dari yang gratis sampai paket lengkap.</p>
+
+      <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="p-6 bg-white rounded-lg shadow-sm">
+          <div class="text-sm text-gray-500">Gratis</div>
+          <div class="text-2xl font-bold mt-2">Rp0</div>
+          <ul class="mt-4 text-sm text-gray-600 space-y-2">
+            <li>• 1 halaman statis</li>
+            <li>• Bandwidth terbatas</li>
+          </ul>
+          <button class="mt-6 w-full border rounded-md py-2">Pilih</button>
+        </div>
+
+        <div class="p-6 bg-white rounded-lg shadow-sm border-2 border-indigo-100">
+          <div class="text-sm text-gray-500">Populer</div>
+          <div class="text-2xl font-bold mt-2">Rp150.000</div>
+          <ul class="mt-4 text-sm text-gray-600 space-y-2">
+            <li>• 5 halaman</li>
+            <li>• Custom domain</li>
+            <li>• Support email</li>
+          </ul>
+          <button class="mt-6 w-full bg-indigo-600 text-white rounded-md py-2">Pilih</button>
+        </div>
+
+        <div class="p-6 bg-white rounded-lg shadow-sm">
+          <div class="text-sm text-gray-500">Bisnis</div>
+          <div class="text-2xl font-bold mt-2">Rp450.000</div>
+          <ul class="mt-4 text-sm text-gray-600 space-y-2">
+            <li>• Halaman tak terbatas</li>
+            <li>• Integrasi pembayaran</li>
+            <li>• Priority support</li>
+          </ul>
+          <button class="mt-6 w-full border rounded-md py-2">Pilih</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="bg-indigo-50">
+      <div class="max-w-4xl mx-auto px-6 py-12">
+        <h3 class="text-2xl font-bold">Hubungi Kami</h3>
+        <p class="text-gray-600 mt-2">Isi form berikut jika ingin demo atau penyesuaian.</p>
+
+        <form id="contactForm" class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4" onsubmit="return false;">
+          <input class="p-3 rounded-md border" placeholder="Nama" />
+          <input class="p-3 rounded-md border" placeholder="Email" />
+          <input class="p-3 rounded-md border md:col-span-2" placeholder="Subjek" />
+          <textarea class="p-3 rounded-md border md:col-span-2" rows="5" placeholder="Pesan..."></textarea>
+          <button type="submit" class="md:col-span-2 bg-indigo-600 text-white px-4 py-3 rounded-md">Kirim Pesan</button>
+        </form>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t bg-white">
+    <div class="max-w-6xl mx-auto px-6 py-6 flex flex-col md:flex-row justify-between items-center">
+      <div class="text-sm text-gray-600">© " + new Date().getFullYear() + " Nedanik. All rights reserved.</div>
+      <div class="flex gap-4 mt-4 md:mt-0">
+        <a class="text-sm hover:text-indigo-600" href="#">Privacy</a>
+        <a class="text-sm hover:text-indigo-600" href="#">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Small JS for menu toggle
+    const menuBtn = document.getElementById('menuBtn');
+    const mainNav = document.getElementById('mainNav');
+    menuBtn.addEventListener('click', () => {
+      mainNav.classList.toggle('hidden');
+    });
+
+    // Insert current year in footer (fallback for the template string above)
+    document.addEventListener('DOMContentLoaded', () => {
+      const foot = document.querySelector('footer .text-sm');
+      if (foot) foot.textContent = `© ${new Date().getFullYear()} Nedanik. All rights reserved.`;
+    });
+  </script>
+</body>
+</html>
